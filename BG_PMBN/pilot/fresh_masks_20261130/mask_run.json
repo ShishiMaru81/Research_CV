@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "adapt:healthy:accepted": 159,
+    "adapt:healthy:no_supported_leaf_mask": 5,
+    "adapt:tungro:accepted": 304,
+    "adapt:tungro:no_supported_leaf_mask": 13,
+    "development:healthy:accepted": 32,
+    "development:healthy:no_supported_leaf_mask": 1,
+    "development:tungro:accepted": 66,
+    "development:tungro:no_supported_leaf_mask": 1
+  },
+  "device": "cpu",
+  "revision": "a509aac54fdd7af59f843135f2f7cee307283c88",
+  "seconds": 548.2669037000014,
+  "torch": "2.6.0+cpu",
+  "weight_sha256": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f"
+}

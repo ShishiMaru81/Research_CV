@@ -1,0 +1,23 @@
+{
+  "doi": "10.17632/86s4jzj2m4.3",
+  "release_version": 3,
+  "publication_date": "2026-09-01",
+  "license": "CC BY 4.0",
+  "source_url": "https://data.mendeley.com/datasets/86s4jzj2m4/3",
+  "archive_size_bytes": 5632829086,
+  "file_identifier": "bdd5d753-3c16-4491-bc4a-5d003ec9e386",
+  "acquired_zip_member_counts": {
+    "healthy_originals": 1575,
+    "tungro_originals": 2244,
+    "tungro_annotations": 2244
+  },
+  "published_files_sha256": {
+    "metadata_v3.xlsx": "17d635b5b1f7ecee1c1fd2e907f8f02b9e4f21462b29b7ed35da3ea61d87ab41",
+    "README_v3.md": "b9017ba297b8622c0b04b2bdd652dad92e9d1040635a6284aa1dc2c910c21bcf",
+    "annotation_protocol_v3.pdf": "5f5260ea4557876759b1776c2c31a1e64f7759412ebc2b6bf7b02d4183daeb98"
+  },
+  "index_sha256": "652dfb6dfbf46d7c396a1d376463ac8f2b100bc4e67189803a81b27f961244e8",
+  "partial_archive_range_receipt_sha256": "697e4d68148580c19e530e2a30742dc32a629a2700e0e3942dbd57ca107ed5d5",
+  "annotation_schema_audit_sha256": "9ea44b10beb3d63bbfcce0b4130f09cc00a41cc9bf9a8a0d1b9c314f615a757d",
+  "scope": "The acquired ranges contain selected members. Verification covers all selected members and their release metadata."
+}

@@ -1,0 +1,6 @@
+# Preserve the byte identities used in protocol and result receipts.
+*.py -text
+*.ipynb -text
+*.json -text
+*.jsonl -text
+*.csv -text

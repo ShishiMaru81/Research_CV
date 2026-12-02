@@ -1,0 +1,17 @@
+{"stage": "checkpoint", "id": "source", "status": "completed", "seconds": 10.828032879999995}
+{"stage": "cohort", "id": "calibration", "status": "completed", "seconds": 96.58959550799997}
+{"stage": "ordered_batches", "id": "101", "status": "completed", "seconds": 0.12257341999998062}
+{"stage": "fit", "id": "101_reset", "status": "completed", "seconds": 5.260624381000014}
+{"stage": "fit", "id": "101_retain", "status": "completed", "seconds": 1.3866871249999804}
+{"stage": "paired_recurrence", "id": "101_3", "status": "completed", "seconds": 0.021802997000008872}
+{"stage": "paired_recurrence", "id": "101_12", "status": "completed", "seconds": 0.009345047000010709}
+{"stage": "ordered_batches", "id": "202", "status": "completed", "seconds": 0.029721090999998978}
+{"stage": "fit", "id": "202_reset", "status": "completed", "seconds": 1.391119700000047}
+{"stage": "fit", "id": "202_retain", "status": "completed", "seconds": 1.3958158530000446}
+{"stage": "paired_recurrence", "id": "202_3", "status": "completed", "seconds": 0.009166490000040994}
+{"stage": "paired_recurrence", "id": "202_12", "status": "completed", "seconds": 0.008190968999997494}
+{"stage": "ordered_batches", "id": "303", "status": "completed", "seconds": 0.02596236200002977}
+{"stage": "fit", "id": "303_reset", "status": "completed", "seconds": 1.3927989960000104}
+{"stage": "fit", "id": "303_retain", "status": "completed", "seconds": 1.395963002999963}
+{"stage": "paired_recurrence", "id": "303_3", "status": "completed", "seconds": 0.008410204000028898}
+{"stage": "paired_recurrence", "id": "303_12", "status": "completed", "seconds": 0.008215608999989854}

@@ -1,0 +1,66 @@
+{
+  "accepted_adaptation_masks": {
+    "0": 93,
+    "1": 73
+  },
+  "candidate_screen": "review_20261130",
+  "counts": {
+    "adapt:healthy": 92,
+    "adapt:tungro": 73,
+    "development:healthy": 33,
+    "development:tungro": 52,
+    "donors:brown_spot": 2,
+    "donors:rice_blast": 1,
+    "donors:scald": 4,
+    "donors:sheath_blight": 3,
+    "donors:tungro": 8,
+    "test:healthy": 32,
+    "test:tungro": 54
+  },
+  "development_mask_count": 28,
+  "donors": {
+    "adapt": 8,
+    "development": 10
+  },
+  "fit_bundle_sha256": "d281132aa0638510baeb27f5a1e94aac6743a59f307166e36dd23af91a3c7a8a",
+  "protocol": {
+    "adapt_sha256": "cd58d698add2a476ad9dd91295bb18f1da5d2a40a7e064ec192b7bd67d0d8ed1",
+    "batch_size": 32,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 8142,
+    "capture_guard_sha256": "b34d6d203ff011fea932b32be48ab49364aa436abef8dd301da33ae08bd9a1e8",
+    "checkpoint_sha256": "d1277ac856628dc7f55ee509b192eb87fe4734def61b37734c33afed8b0606c1",
+    "classes": [
+      "healthy",
+      "tungro"
+    ],
+    "draw_seeds": [
+      101,
+      202,
+      303
+    ],
+    "fit_payload_sha256": "b6f904416cb01f400292d8a6f4771ec1f2e60aa6bf0da87b0717b9329457d970",
+    "group_manifest_sha256": "58bf1bff6c44ad3f34efd243cadb5a6b2a60eb53ebe10d98fdd1979d2a12fd27",
+    "groups_per_panel": 96,
+    "legacy_manifest_sha256": "3a1a981ae73cded5b7dc46f6a3e479594c6d7a71af78e6779f3b3339a8c81466",
+    "mask_origin": "Fresh MobileSAM binary masks on orientation-corrected 224-pixel images",
+    "mask_run_sha256": "965460611daf421e9cfd9ed6d82e11f1047adcc828edca3035885c5b2793562c",
+    "panels_sha256": "5a68bb38092768a7d9a10b7fed2e33afd4bf21a41491d01d6b0e976fab4a98da",
+    "prior_healthy": {
+      "matched": 0.7164685908319185,
+      "shifted": 0.38072289156626504
+    },
+    "review_decisions_sha256": "15d373bd57086e7cbaa25628f2c4065514e9afe79e747248c15bc6b644a2db8b",
+    "schema": 1,
+    "score_manifest_sha256": "609ba293aae56bfe0fcf5435f52d50c10f7a73b0c88c768943d25f96e4b4ec80",
+    "score_payload_sha256": "67f1e4969a3c31edf114d2e1325d96fb44669220c5935fbb7a175a863b5f5dbf",
+    "seed": 42,
+    "segmentation_revision": "a509aac54fdd7af59f843135f2f7cee307283c88",
+    "segmentation_weight_sha256": "6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f",
+    "task": "brri_rice_disease_pest__to__riceleafbd"
+  },
+  "release": "release_20261130",
+  "score_bundle_sha256": "f85220894f33dc32b3e7e2835996d05c7fd4721b0314a158f7759da5630f1bfd",
+  "source_train_prior_includes_checkpoint_exposures": true,
+  "supplemental_capture_exclusions": 98
+}

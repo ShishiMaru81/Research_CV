@@ -1,0 +1,14 @@
+{
+  "affected_files": 2244,
+  "correction": "Use folder and workbook labels for classification. Verify archive annotations under the observed class-3 code.",
+  "evidence": "downloads/annotation_id_audit.csv",
+  "prior_expected_tungro_id": "4",
+  "status": "failed_documentation_map",
+  "verified_archive_annotation_ids": {
+    "Blast": "0",
+    "Brown spot": "1",
+    "Leaf smut": "2",
+    "Rice Tungro": "3",
+    "Sheath blight": "4"
+  }
+}

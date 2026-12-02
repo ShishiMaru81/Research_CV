@@ -1,0 +1,48 @@
+{
+  "role": "development",
+  "smoke": false,
+  "views": {
+    "background_only": {
+      "accuracy": 0.5714285714285714,
+      "flip_rate_vs_raw": 0.2857142857142857,
+      "macro_f1": 0.4285714285714286,
+      "mean_true_class_margin": 0.13549357652664185,
+      "n": 28
+    },
+    "field": {
+      "accuracy": 0.75,
+      "flip_rate_vs_raw": 0.10714285714285714,
+      "macro_f1": 0.604040404040404,
+      "mean_true_class_margin": 0.5457437038421631,
+      "n": 28
+    },
+    "leaf_only": {
+      "accuracy": 0.75,
+      "flip_rate_vs_raw": 0.03571428571428571,
+      "macro_f1": 0.5366430260047281,
+      "mean_true_class_margin": 1.717739462852478,
+      "n": 28
+    },
+    "raw": {
+      "accuracy": 0.7857142857142857,
+      "flip_rate_vs_raw": 0.0,
+      "macro_f1": 0.6347826086956522,
+      "mean_true_class_margin": 0.5438033938407898,
+      "n": 28
+    },
+    "sham": {
+      "accuracy": 0.7857142857142857,
+      "flip_rate_vs_raw": 0.0,
+      "macro_f1": 0.6347826086956522,
+      "mean_true_class_margin": 0.5438033938407898,
+      "n": 28
+    },
+    "white": {
+      "accuracy": 0.9642857142857143,
+      "flip_rate_vs_raw": 0.25,
+      "macro_f1": 0.9577677224736048,
+      "mean_true_class_margin": 1.4065310955047607,
+      "n": 28
+    }
+  }
+}

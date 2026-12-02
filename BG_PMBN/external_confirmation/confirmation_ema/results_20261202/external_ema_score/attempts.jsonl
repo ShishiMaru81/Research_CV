@@ -1,0 +1,15 @@
+{"stage": "checkpoint", "id": "source", "status": "completed", "seconds": 9.629377458000022}
+{"stage": "cohort", "id": "score", "status": "completed", "seconds": 134.05206745500004}
+{"stage": "score", "id": "source_only", "status": "completed", "seconds": 9.205001172000038}
+{"stage": "score", "id": "101_reset_3", "status": "completed", "seconds": 5.609501483000031}
+{"stage": "score", "id": "101_reset_12", "status": "completed", "seconds": 5.693375070999991}
+{"stage": "score", "id": "101_retain_3", "status": "completed", "seconds": 5.734415675000037}
+{"stage": "score", "id": "101_retain_12", "status": "completed", "seconds": 5.762401199999999}
+{"stage": "score", "id": "202_reset_3", "status": "completed", "seconds": 5.730921227999943}
+{"stage": "score", "id": "202_reset_12", "status": "completed", "seconds": 5.8359214009999505}
+{"stage": "score", "id": "202_retain_3", "status": "completed", "seconds": 5.881876663000071}
+{"stage": "score", "id": "202_retain_12", "status": "completed", "seconds": 5.92824598499999}
+{"stage": "score", "id": "303_reset_3", "status": "completed", "seconds": 5.871761052000011}
+{"stage": "score", "id": "303_reset_12", "status": "completed", "seconds": 5.999435818000052}
+{"stage": "score", "id": "303_retain_3", "status": "completed", "seconds": 6.053483658000005}
+{"stage": "score", "id": "303_retain_12", "status": "completed", "seconds": 6.107911376999937}

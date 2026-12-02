@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "ea8de62cb126e183a1f90ed1c31f7d654fe620be684e3fee8cc7e1d5ceae7e25",
+  "fit_zip_sha256": "3ee8af798f5eec8a4c4bf6c047208dd5971ece0512d672b087df2e441aa5c81b",
+  "score_zip_sha256": "c4fef3ed92153e14ce84865bb38e8e1cc8bae7684f9c23d0536ce1fd81fd18e3",
+  "runtime_index_sha256": "2ebccd268ff47c2fc91c491900bb41422be52790e91925857535f1b456522b71",
+  "runtime_files": {
+    "checkpoint.pth": "d1277ac856628dc7f55ee509b192eb87fe4734def61b37734c33afed8b0606c1",
+    "pilot.py": "8ee018bd3fb103c3005a13617f9c594e0222d6f87e7c4d5dfbeca805e4c0ba3b",
+    "curate.py": "20e512db585d78a8b6a288b5a1b2dbbf9e493f8924195c229b6633c661a09fb0",
+    "external_ema.py": "df634d5ab5db1363a22310de6824b5f4f2e0aae2e63928a991c60b9df9dc72b9",
+    "dev_ema.py": "037f766d330e6aba5c09b0ea36448f15114ee62d4f801aa1dd1eb140625c1766",
+    "dev_blend.py": "0795929b5637decca78630ad5fa1309c410fc995dfe54f3639e6f8d66bf23fc8"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "boundary": "2025-04-26",
+  "budgets_batches": [
+    3,
+    12
+  ],
+  "bundle_sha256": {
+    "calibration": "b9a18b2f6049a53b59c8a28bde38a9ec4530d871a51e9a30e2757e96eccd7f0d",
+    "score": "c4fef3ed92153e14ce84865bb38e8e1cc8bae7684f9c23d0536ce1fd81fd18e3"
+  },
+  "calibration_exported": {
+    "2025-04-01": {
+      "healthy": 11,
+      "tungro": 10
+    },
+    "2025-04-02": {
+      "healthy": 18,
+      "tungro": 0
+    },
+    "2025-04-04": {
+      "healthy": 43,
+      "tungro": 0
+    },
+    "2025-04-09": {
+      "healthy": 0,
+      "tungro": 8
+    },
+    "2025-04-12": {
+      "healthy": 1,
+      "tungro": 2
+    },
+    "2025-04-20": {
+      "healthy": 0,
+      "tungro": 1
+    },
+    "2025-04-23": {
+      "healthy": 162,
+      "tungro": 39
+    },
+    "2025-04-25": {
+      "healthy": 43,
+      "tungro": 173
+    },
+    "2025-04-26": {
+      "healthy": 37,
+      "tungro": 54
+    }
+  },
+  "calibration_pool": {
+    "2025-04-01": {
+      "healthy": 23,
+      "tungro": 10
+    },
+    "2025-04-02": {
+      "healthy": 36,
+      "tungro": 0
+    },
+    "2025-04-04": {
+      "healthy": 61,
+      "tungro": 0
+    },
+    "2025-04-09": {
+      "healthy": 1,
+      "tungro": 8
+    },
+    "2025-04-12": {
+      "healthy": 1,
+      "tungro": 2
+    },
+    "2025-04-20": {
+      "healthy": 0,
+      "tungro": 1
+    },
+    "2025-04-23": {
+      "healthy": 231,
+      "tungro": 39
+    },
+    "2025-04-25": {
+      "healthy": 69,
+      "tungro": 175
+    },
+    "2025-04-26": {
+      "healthy": 55,
+      "tungro": 54
+    }
+  },
+  "design": "Across-date chronological split based on the original filenames in the repository's metadata workbook.",
+  "n_groups": {
+    "calibration_pool": 766,
+    "calibration_used": 602,
+    "score": 1471
+  },
+  "protocol_sha256": "ea8de62cb126e183a1f90ed1c31f7d654fe620be684e3fee8cc7e1d5ceae7e25",
+  "release_doi": "10.17632/86s4jzj2m4.3",
+  "score": {
+    "2025-04-29": {
+      "healthy": 361,
+      "tungro": 180
+    },
+    "2025-04-30": {
+      "healthy": 120,
+      "tungro": 210
+    },
+    "2025-05-02": {
+      "healthy": 3,
+      "tungro": 123
+    },
+    "2025-05-03": {
+      "healthy": 160,
+      "tungro": 314
+    }
+  }
+}

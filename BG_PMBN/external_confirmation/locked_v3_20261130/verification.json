@@ -1,0 +1,62 @@
+{
+  "archive_sha256": {
+    "calibration": "b9a18b2f6049a53b59c8a28bde38a9ec4530d871a51e9a30e2757e96eccd7f0d",
+    "score": "c4fef3ed92153e14ce84865bb38e8e1cc8bae7684f9c23d0536ce1fd81fd18e3"
+  },
+  "calibration_dates": [
+    "2025-04-01",
+    "2025-04-02",
+    "2025-04-04",
+    "2025-04-09",
+    "2025-04-12",
+    "2025-04-20",
+    "2025-04-23",
+    "2025-04-25",
+    "2025-04-26"
+  ],
+  "calibration_draw_long_support": [
+    {
+      "healthy": 148,
+      "tungro": 236
+    },
+    {
+      "healthy": 148,
+      "tungro": 236
+    },
+    {
+      "healthy": 148,
+      "tungro": 236
+    }
+  ],
+  "calibration_draw_short_support": [
+    {
+      "healthy": 37,
+      "tungro": 59
+    },
+    {
+      "healthy": 37,
+      "tungro": 59
+    },
+    {
+      "healthy": 37,
+      "tungro": 59
+    }
+  ],
+  "domestic_images_screened": 5419,
+  "eligible_archive_image_counts": {
+    "calibration": 602,
+    "score": 1471
+  },
+  "protocol_sha256": "ea8de62cb126e183a1f90ed1c31f7d654fe620be684e3fee8cc7e1d5ceae7e25",
+  "score_dates": [
+    "2025-04-29",
+    "2025-04-30",
+    "2025-05-02",
+    "2025-05-03"
+  ],
+  "score_label_support": {
+    "healthy": 644,
+    "tungro": 827
+  },
+  "status": "verified"
+}

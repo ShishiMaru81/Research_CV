@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "scored_groups": 1471,
+  "states": 13,
+  "predictions": 19123,
+  "arm_intervals_checked": 13,
+  "contrast_intervals_checked": 28,
+  "date_sensitivity_panels_checked": 8,
+  "score_summary_sha256": "14e1c7857666c43454d6820b205d61fa386a1803bac5e12166f4524fbe648a0b",
+  "predictions_sha256": "14f576e3ec91c995a21ee240672c4f71723572922aca300afab8596f067121fe",
+  "fit_output_archive_sha256": "1a4983c1086a2c16a0df23d94fbdb07a6088dbd6dd9300ed070eb42f681906f0",
+  "score_output_archive_sha256": "e40c130889fd98fd07b24d318a77aa080547b21a400b947767d51bbfd27eca71"
+}

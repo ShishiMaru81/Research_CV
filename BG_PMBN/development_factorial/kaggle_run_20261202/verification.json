@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "groups": 85,
+  "predictions": 7225,
+  "arm_intervals": 85,
+  "contrast_intervals": 200,
+  "attempts": 219,
+  "legacy_buffers_exact": 60,
+  "legacy_buffers_checked": 60,
+  "legacy_buffer_max_scaled_difference": 0.0,
+  "max_ema_recurrence_residual": 2.1814898177238178e-07,
+  "source_logit_max_abs_difference": 0.0,
+  "summary_sha256": "6c95c72f02d5eccecba8b634c77c4472a1ad3c61cd0510adc40eb872a82c43b6",
+  "predictions_sha256": "f53de21d1cf5402407e4fecb0bd34f1fde2a74c51156be2197277fc577161a5e",
+  "archive_sha256": "546cc497f93e3c0efab57c125888d7937795e312c97a7b401ac7ffefd959e9f0"
+}
