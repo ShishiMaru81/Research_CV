@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "calibration_groups": 151,
+  "fitted_states": 6,
+  "fit_stages": 9,
+  "fit_receipt_sha256": "104888e07c9272b4e1f0e5740aec1956bc645fc8c4994f318a2a05b1cd0973fe",
+  "fit_archive_sha256": "cc7001d1d26af883a112965d517adba9b1a7570bfb710cb8b088f0abd369a63a"
+}

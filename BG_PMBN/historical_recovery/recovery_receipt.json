@@ -1,0 +1,69 @@
+{
+  "archive_sha256": "c55b05af5eb05b624498b52179c429121d27a3218748074482dbecdc479c6a1d",
+  "identical_local_payloads": 24,
+  "new_rows": 0,
+  "weight_files": 0,
+  "largest_difference_due_to_frozen_numeric_precision": 8.596165739005457e-06,
+  "missing_cells": [
+    [
+      "brri_rice_disease_pest",
+      "riceleafbd",
+      "efficientnet_b0"
+    ],
+    [
+      "brri_rice_disease_pest",
+      "riceleafbd",
+      "mobilenetv2_100"
+    ],
+    [
+      "brri_rice_disease_pest",
+      "riceleafbd",
+      "resnet50"
+    ],
+    [
+      "dhan_shomadhan",
+      "brri_rice_disease_pest",
+      "mobilenetv2_100"
+    ],
+    [
+      "dhan_shomadhan",
+      "riceleafbd",
+      "efficientnet_b0"
+    ],
+    [
+      "dhan_shomadhan",
+      "riceleafbd",
+      "mobilenetv2_100"
+    ],
+    [
+      "dhan_shomadhan",
+      "riceleafbd",
+      "resnet50"
+    ],
+    [
+      "riceleafbd",
+      "brri_rice_disease_pest",
+      "efficientnet_b0"
+    ],
+    [
+      "riceleafbd",
+      "brri_rice_disease_pest",
+      "mobilenetv2_100"
+    ],
+    [
+      "riceleafbd",
+      "brri_rice_disease_pest",
+      "resnet50"
+    ],
+    [
+      "riceleafbd",
+      "dhan_shomadhan",
+      "efficientnet_b0"
+    ],
+    [
+      "riceleafbd",
+      "dhan_shomadhan",
+      "resnet50"
+    ]
+  ]
+}

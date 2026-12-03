@@ -1,0 +1,19 @@
+train_dataset,test_dataset,model,seed,n_samples,in_dataset_macro_f1,cross_macro_f1,generalization_gap,source
+BRRI,Dhan-Shomadhan,EfficientNet-B0,42,103,0.700074,0.251416,0.448658,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+BRRI,Dhan-Shomadhan,MobileNetV2,42,103,0.642291,0.409091,0.233200,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+BRRI,Dhan-Shomadhan,ResNet50,42,103,0.835867,0.526933,0.308934,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+BRRI,RiceLeafBD,EfficientNet-B0,42,117,0.881677,0.424082,0.457595,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+BRRI,RiceLeafBD,MobileNetV2,42,117,0.767399,0.572618,0.194781,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+BRRI,RiceLeafBD,ResNet50,42,117,0.786626,0.299848,0.486778,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+Dhan-Shomadhan,BRRI,EfficientNet-B0,42,204,0.673250,0.359978,0.313272,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+Dhan-Shomadhan,BRRI,MobileNetV2,42,204,0.608807,0.295546,0.313261,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+Dhan-Shomadhan,BRRI,ResNet50,42,204,0.574494,0.373364,0.201130,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+Dhan-Shomadhan,RiceLeafBD,EfficientNet-B0,42,133,0.896215,0.523993,0.372222,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+Dhan-Shomadhan,RiceLeafBD,MobileNetV2,42,133,0.816473,0.525887,0.290586,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+Dhan-Shomadhan,RiceLeafBD,ResNet50,42,133,0.917742,0.595652,0.322090,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+RiceLeafBD,BRRI,EfficientNet-B0,42,127,0.980769,0.374944,0.605825,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+RiceLeafBD,BRRI,MobileNetV2,42,127,0.962013,0.333059,0.628954,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+RiceLeafBD,BRRI,ResNet50,42,127,0.990322,0.624729,0.365593,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+RiceLeafBD,Dhan-Shomadhan,EfficientNet-B0,42,51,0.953235,0.383065,0.570170,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+RiceLeafBD,Dhan-Shomadhan,MobileNetV2,42,51,0.907895,0.509804,0.398091,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv
+RiceLeafBD,Dhan-Shomadhan,ResNet50,42,51,0.929642,0.470588,0.459054,frozen_results_v2/crossdataset_matrix.csv; frozen_results_v2/generalization_gap.csv

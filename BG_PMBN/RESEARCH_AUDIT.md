@@ -1,6 +1,6 @@
 # Research audit
 
-29–30 November 2026 · [Audited phase0-instrumentation snapshot](https://github.com/ShishiMaru81/Research_CV/tree/aa4a51c4d025a227f6255bb3300d185cd036c98b)
+29–30 November 2026 · `D:/Research_Own/Research_CV` · `phase0-instrumentation` at `aa4a51c4d025a227f6255bb3300d185cd036c98b`
 
 ## Findings that determine the next experiment
 

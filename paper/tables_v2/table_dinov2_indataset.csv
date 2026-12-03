@@ -1,0 +1,4 @@
+model,dataset,n_seeds,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,n_samples,source
+DINOv2,BRRI,3,0.722222,0.000000,0.693572,0.000000,414,frozen_results_v2/dinov2_indataset.csv
+DINOv2,Dhan-Shomadhan,3,0.718563,0.000000,0.697004,0.000000,167,frozen_results_v2/dinov2_indataset.csv
+DINOv2,RiceLeafBD,3,0.923404,0.000000,0.935639,0.000000,235,frozen_results_v2/dinov2_indataset.csv

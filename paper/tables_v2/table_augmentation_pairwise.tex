@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{Seed-42 strong-augmentation paired comparison for each transfer cell. Source: \texttt{frozen\_results\_v2/mitigation\_pairwise\_aug.csv}.}
+\label{tab:augmentation_pairwise}
+\begin{tabular}{lrrrrrrr}
+\toprule
+train\_dataset & test\_dataset & model & seed & baseline\_cross\_macro\_f1 & aug\_cross\_macro\_f1 & cross\_f1\_improvement & gap\_reduction \\
+\midrule
+BRRI & Dhan-Shomadhan & EfficientNet-B0 & 42.000 & 0.251 & 0.401 & 0.150 & 0.099 \\
+BRRI & Dhan-Shomadhan & MobileNetV2 & 42.000 & 0.409 & 0.396 & -0.013 & -0.080 \\
+BRRI & Dhan-Shomadhan & ResNet50 & 42.000 & 0.527 & 0.456 & -0.071 & -0.077 \\
+BRRI & RiceLeafBD & EfficientNet-B0 & 42.000 & 0.424 & 0.469 & 0.045 & 0.168 \\
+BRRI & RiceLeafBD & MobileNetV2 & 42.000 & 0.573 & 0.273 & -0.300 & -0.360 \\
+BRRI & RiceLeafBD & ResNet50 & 42.000 & 0.300 & 0.716 & 0.416 & 0.343 \\
+Dhan-Shomadhan & BRRI & EfficientNet-B0 & 42.000 & 0.360 & 0.323 & -0.037 & -0.033 \\
+Dhan-Shomadhan & BRRI & MobileNetV2 & 42.000 & 0.296 & 0.344 & 0.049 & 0.086 \\
+Dhan-Shomadhan & BRRI & ResNet50 & 42.000 & 0.373 & 0.573 & 0.200 & 0.158 \\
+Dhan-Shomadhan & RiceLeafBD & EfficientNet-B0 & 42.000 & 0.524 & 0.676 & 0.152 & 0.208 \\
+Dhan-Shomadhan & RiceLeafBD & MobileNetV2 & 42.000 & 0.526 & 0.574 & 0.048 & -0.096 \\
+Dhan-Shomadhan & RiceLeafBD & ResNet50 & 42.000 & 0.596 & 0.617 & 0.021 & 0.101 \\
+RiceLeafBD & BRRI & EfficientNet-B0 & 42.000 & 0.375 & 0.452 & 0.077 & 0.067 \\
+RiceLeafBD & BRRI & MobileNetV2 & 42.000 & 0.333 & 0.504 & 0.171 & 0.162 \\
+RiceLeafBD & BRRI & ResNet50 & 42.000 & 0.625 & 0.719 & 0.094 & 0.084 \\
+RiceLeafBD & Dhan-Shomadhan & EfficientNet-B0 & 42.000 & 0.383 & 0.420 & 0.037 & 0.022 \\
+RiceLeafBD & Dhan-Shomadhan & MobileNetV2 & 42.000 & 0.510 & 0.572 & 0.062 & 0.058 \\
+RiceLeafBD & Dhan-Shomadhan & ResNet50 & 42.000 & 0.471 & 0.574 & 0.104 & 0.073 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,32 @@
+{
+  "archived_source_manifest_sha256": "3a1a981ae73cded5b7dc46f6a3e479594c6d7a71af78e6779f3b3339a8c81466",
+  "domestic_fingerprints_sha256": "7c8e4ef4912e60f03458b448be25ef1f69d4b305525142b1f65e6408a1923842",
+  "files": {
+    "config.yaml": "8904fa5ef4833fdcb2936b2752d2dfb55b736628e50092da8c6f00dba30411d2",
+    "imagenet_resnet50_a1.safetensors": "773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb",
+    "results/manifest.csv": "050d28c440b6435a36fa1e82c9b33dd289640acb545f8eccd029fdd6bbb7d68c",
+    "src/data_loader.py": "6ef74fe7995f68b842ed7913f7433b11c80c588dffcac800557a8f90d3be8ec8",
+    "src/train.py": "a1cf0c274f7dac46fe9e04f3eb525abb96aa5c46f3e565e168019a9dcfa9eb94",
+    "src/utils.py": "179d4bfbed3ba3248c215446fbb3d34e1a7a2a437b40b1a6401fda5a29e22b74",
+    "train_kaggle.py": "929f5adc9ca8bd26ed3267c96862ddebf8d984a70d76ea74c052a32216727968"
+  },
+  "paddy_score_manifest_sha256": "d96d792cd28de52329ba954fdaa26d3c72dfef98c1cbec6692fb5e4750d1fc67",
+  "protocol_sha256": "7331bc9553930322da3fbc3e4ca4275a8637c234eea7e4f788f4b976d3856b8d",
+  "source_curation": {
+    "archived_test_overlap": 2,
+    "conflicting_labels": 3,
+    "keep": 705,
+    "other_group_member": 5
+  },
+  "split_seed": 42,
+  "support": {
+    "train/healthy": 415,
+    "train/tungro": 166,
+    "val/healthy": 88,
+    "val/tungro": 36
+  },
+  "training_seeds": [
+    7,
+    42
+  ]
+}

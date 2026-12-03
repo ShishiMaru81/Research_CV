@@ -1,0 +1,54 @@
+{
+  "all_bn_layers": 53,
+  "batch_size": 32,
+  "batches_per_draw": 3,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 8142,
+  "calibration_counts": [
+    37,
+    59
+  ],
+  "calibration_prior": "shifted",
+  "calibration_view": "raw",
+  "checkpoint_sha256": "72fe8714979e98bf62fa880cffd89d7f179fd7b839eb8e1fe061a863ff0ea39f",
+  "classes": [
+    "healthy",
+    "tungro"
+  ],
+  "dev_blend_sha256": "0795929b5637decca78630ad5fa1309c410fc995dfe54f3639e6f8d66bf23fc8",
+  "dev_ema_sha256": "037f766d330e6aba5c09b0ea36448f15114ee62d4f801aa1dd1eb140625c1766",
+  "development_counts": [
+    33,
+    52
+  ],
+  "development_sha256": "4387063a87d618098244f1978b4f91b347178a9530570e9a9e2b4e18b289a2de",
+  "draw_seeds": [
+    101,
+    202,
+    303
+  ],
+  "expected_scored_states": 10,
+  "experiment": "raw_seed7_development_oracle",
+  "factorial_helper_sha256": "288594c2279a0f958aa004a053245bb52c81f8fbd677ebed40fe02b47c2d8194",
+  "fit_index_sha256": "19b5e2fb4ebb79fe2d4e42331dccdb29a21be5c94f5220f71c3fdad6f3023bdb",
+  "fixed_parameter_digest": "01a3fc03734b62a4c559ed33bfd1ec79d902789266909f6b49be2efbe1954483",
+  "frozen_date": "2026-12-02",
+  "layers": {
+    "deep": "layer3.0.bn1"
+  },
+  "minimum_oracle_gain": 0.02,
+  "momentum": 0.1,
+  "pilot_protocol_sha256": "128aec732ddde16ac7d44f872567ca3fa1eb9effe4959ae26b29a796fff2822e",
+  "primary_contrast": "deep_0.25_oracle_minus_pooled",
+  "primary_target_blend": 0.25,
+  "prior_healthy": {
+    "matched": 0.7142857142857143,
+    "shifted": 0.38072289156626504
+  },
+  "role": "development",
+  "schema": 1,
+  "source_training_spec_sha256": "58fd2f08c3226df07d7d4ed948ae59fc182743cbcbe4a5b70d323acccfb5e494",
+  "target_blends": [
+    0.25
+  ]
+}

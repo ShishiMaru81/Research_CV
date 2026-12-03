@@ -1,0 +1,14 @@
+{
+  "status": "verified",
+  "groups": 85,
+  "states": 40,
+  "predictions": 3400,
+  "arm_intervals": 40,
+  "contrast_intervals": 136,
+  "attempts": 93,
+  "replayed_states": 22,
+  "replay_max_abs_logit_difference": 0.0,
+  "mixture_max_abs_buffer_difference": 0.0,
+  "summary_sha256": "e34a76e87a1b8a67b46c3b0de7573029778b622fb5e33ef5a4c3142709f94984",
+  "archive_sha256": "123466461742c33570930b71d05016f9086da5ac25c84fbda7be34dc877dc153"
+}

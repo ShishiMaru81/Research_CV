@@ -1,0 +1,33 @@
+{
+  "checkpoint_sha256": "19eb7b990ba1929149b59f8f92a0859e84a8b12a2830bb53e5c0846c9c9ba1c1",
+  "model": "resnet50",
+  "source_training_datasets": [
+    "brri_rice_disease_pest"
+  ],
+  "classes": [
+    "healthy",
+    "tungro"
+  ],
+  "class_to_index": {
+    "healthy": 0,
+    "tungro": 1
+  },
+  "train_seed": 1337,
+  "split_seed": 42,
+  "augmentation": "default",
+  "run_tag": "to-riceleafbd__classes-healthy+tungro__mask-sam_leaf",
+  "all_named_tensors_comparison": {
+    "week5_progress": {
+      "sha256": "1e01908d9e28794657b1d9a794f5f8e07fc48de6f604d9b1f68911237ff508c5",
+      "equal_named_tensors": 0,
+      "equal_non_counter_tensors": 0,
+      "tensor_count": 320
+    },
+    "week12_baselines_and_adabn": {
+      "sha256": "d1277ac856628dc7f55ee509b192eb87fe4734def61b37734c33afed8b0606c1",
+      "equal_named_tensors": 53,
+      "equal_non_counter_tensors": 0,
+      "tensor_count": 320
+    }
+  }
+}

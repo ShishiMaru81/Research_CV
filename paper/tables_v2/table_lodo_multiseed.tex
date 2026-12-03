@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Leave-one-dataset-out macro-F1 across three seeds. Source: \texttt{frozen\_results\_v2/lodo\_all\_seeds.csv}.}
+\label{tab:lodo_multiseed}
+\begin{tabular}{lrrrrr}
+\toprule
+held\_out\_dataset & model & n\_seeds & macro\_f1\_mean & macro\_f1\_std & n\_samples \\
+\midrule
+BRRI & EfficientNet-B0 & 3.000 & 0.162 & 0.031 & 295.000 \\
+BRRI & MobileNetV2 & 3.000 & 0.235 & 0.032 & 295.000 \\
+BRRI & ResNet50 & 3.000 & 0.291 & 0.030 & 295.000 \\
+Dhan-Shomadhan & EfficientNet-B0 & 3.000 & 0.458 & 0.031 & 124.000 \\
+Dhan-Shomadhan & MobileNetV2 & 3.000 & 0.313 & 0.014 & 124.000 \\
+Dhan-Shomadhan & ResNet50 & 3.000 & 0.370 & 0.022 & 124.000 \\
+RiceLeafBD & EfficientNet-B0 & 3.000 & 0.492 & 0.043 & 171.000 \\
+RiceLeafBD & MobileNetV2 & 3.000 & 0.501 & 0.079 & 171.000 \\
+RiceLeafBD & ResNet50 & 3.000 & 0.398 & 0.013 & 171.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

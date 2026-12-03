@@ -1,0 +1,136 @@
+{
+  "augmentation": "default",
+  "best_val_macro_f1": 0.932054794520548,
+  "checkpoint_path": "checkpoint.pth",
+  "class_to_index": {
+    "healthy": 0,
+    "tungro": 1
+  },
+  "classes": [
+    "healthy",
+    "tungro"
+  ],
+  "eval_dataset": "brri_rice_disease_pest",
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 0.6567900746086173,
+      "val_accuracy": 0.8629032373428345,
+      "val_loss": 0.6260926954207882,
+      "val_macro_f1": 0.8322590912707886
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 0.6070030033075461,
+      "val_accuracy": 0.8629032373428345,
+      "val_loss": 0.5565459132194519,
+      "val_macro_f1": 0.8399027872712084
+    },
+    {
+      "epoch": 3.0,
+      "train_loss": 0.5699962185705385,
+      "val_accuracy": 0.8709677457809448,
+      "val_loss": 0.5269829803897489,
+      "val_macro_f1": 0.8503770739064856
+    },
+    {
+      "epoch": 4.0,
+      "train_loss": 0.5149725443730051,
+      "val_accuracy": 0.8629032373428345,
+      "val_loss": 0.4395217155256579,
+      "val_macro_f1": 0.8399027872712084
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": 0.419043647186276,
+      "val_accuracy": 0.8951612710952759,
+      "val_loss": 0.36025048071338284,
+      "val_macro_f1": 0.8792599805258033
+    },
+    {
+      "epoch": 6.0,
+      "train_loss": 0.34618261020483126,
+      "val_accuracy": 0.8951612710952759,
+      "val_loss": 0.3221973824885584,
+      "val_macro_f1": 0.8822928075940124
+    },
+    {
+      "epoch": 7.0,
+      "train_loss": 0.28099469104445124,
+      "val_accuracy": 0.8951612710952759,
+      "val_loss": 0.23608337390807368,
+      "val_macro_f1": 0.8775727196779828
+    },
+    {
+      "epoch": 8.0,
+      "train_loss": 0.23852172434945526,
+      "val_accuracy": 0.9274193644523621,
+      "val_loss": 0.2085071965571373,
+      "val_macro_f1": 0.9152426520847573
+    },
+    {
+      "epoch": 9.0,
+      "train_loss": 0.20281236917549894,
+      "val_accuracy": 0.9435483813285828,
+      "val_loss": 0.17491102410900977,
+      "val_macro_f1": 0.932054794520548
+    },
+    {
+      "epoch": 10.0,
+      "train_loss": 0.18957169218030526,
+      "val_accuracy": 0.9112903475761414,
+      "val_loss": 0.17587614684335648,
+      "val_macro_f1": 0.8964076858813701
+    },
+    {
+      "epoch": 11.0,
+      "train_loss": 0.17809580025389765,
+      "val_accuracy": 0.9274193644523621,
+      "val_loss": 0.18141833861027995,
+      "val_macro_f1": 0.9152426520847573
+    },
+    {
+      "epoch": 12.0,
+      "train_loss": 0.15373260457318744,
+      "val_accuracy": 0.9032257795333862,
+      "val_loss": 0.1881142864304204,
+      "val_macro_f1": 0.8892857142857142
+    },
+    {
+      "epoch": 13.0,
+      "train_loss": 0.1402225583637848,
+      "val_accuracy": 0.9032257795333862,
+      "val_loss": 0.17585800684267475,
+      "val_macro_f1": 0.8892857142857142
+    },
+    {
+      "epoch": 14.0,
+      "train_loss": 0.14237824692783585,
+      "val_accuracy": 0.8951612710952759,
+      "val_loss": 0.2320687347842801,
+      "val_macro_f1": 0.8822928075940124
+    },
+    {
+      "epoch": 15.0,
+      "train_loss": 0.1114436084350087,
+      "val_accuracy": 0.9112903475761414,
+      "val_loss": 0.20233906420969194,
+      "val_macro_f1": 0.8991646336955719
+    },
+    {
+      "epoch": 16.0,
+      "train_loss": 0.11838466747184628,
+      "val_accuracy": 0.8951612710952759,
+      "val_loss": 0.1726376034559742,
+      "val_macro_f1": 0.8792599805258033
+    }
+  ],
+  "model_name": "resnet50",
+  "run_tag": "paddy-raw-source-replication",
+  "seed": 7,
+  "split_seed": 42,
+  "train_datasets": [
+    "brri_rice_disease_pest"
+  ],
+  "train_seed": 7
+}

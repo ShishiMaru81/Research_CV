@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{AdaBN performance aggregated by CNN backbone. Source: \texttt{frozen\_results\_v2/adabn\_results.csv}.}
+\label{tab:adabn_by_model}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & n\_cells & baseline\_macro\_f1\_mean & adabn\_macro\_f1\_mean & delta\_macro\_f1\_mean & delta\_macro\_f1\_std & n\_positive \\
+\midrule
+MobileNetV2 & 6.000 & 0.385 & 0.398 & 0.013 & 0.156 & 3.000 \\
+EfficientNet-B0 & 6.000 & 0.379 & 0.319 & -0.060 & 0.119 & 2.000 \\
+ResNet50 & 6.000 & 0.483 & 0.363 & -0.119 & 0.071 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

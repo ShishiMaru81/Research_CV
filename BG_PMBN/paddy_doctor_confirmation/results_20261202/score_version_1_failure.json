@@ -1,0 +1,15 @@
+{
+  "role": "score",
+  "status": "failed",
+  "version": 1,
+  "script_version_id": 377259233,
+  "kaggle_elapsed_seconds": 19.3,
+  "stage": "pre-inference mount guard",
+  "error": "ValueError: Unexpected mounted input",
+  "sources": [
+    "Paddy Doctor Deep BN Score Inputs",
+    "Paddy Doctor Deep BN Fit version 1"
+  ],
+  "protocol_sha256": "737ffdcf63f75fa72b466b0d129dbaca9473458e7af43d5130ed75bd46f35637",
+  "notebook_sha256": "6dfdaa3650f29337518bc27da3bdc392ea85eb800e0811ff72acdabddc898204"
+}

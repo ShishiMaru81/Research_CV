@@ -1,0 +1,5 @@
+model,n_cells,baseline_mean,augmented_mean,delta_mean,delta_std,n_positive,gap_reduction_mean,source
+EfficientNet-B0,6,0.386246,0.456836,0.070590,0.072534,5,0.088482,frozen_results_v2/mitigation_pairwise_aug.csv
+MobileNetV2,6,0.441001,0.443865,0.002864,0.159741,4,-0.038305,frozen_results_v2/mitigation_pairwise_aug.csv
+ResNet50,6,0.481852,0.609233,0.127381,0.167822,5,0.113625,frozen_results_v2/mitigation_pairwise_aug.csv
+All CNNs,18,0.436366,0.503311,0.066945,0.141701,14,0.054601,frozen_results_v2/mitigation_pairwise_aug.csv

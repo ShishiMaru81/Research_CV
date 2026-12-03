@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-03",
+  "run_location": "Kaggle private interactive GPU session",
+  "notebook": "https://www.kaggle.com/code/happychamp/brri-raw-seed-replication/edit",
+  "launched_cell": "BRRI_Raw_Seed_Training_v2.ipynb",
+  "gpu": "Tesla T4",
+  "cuda_available": true,
+  "committed_version_2": {
+    "script_version_id": 377494118,
+    "status": "cancelled",
+    "training_seconds": 0
+  },
+  "runtime_scratch": "Temporary directory placed on the same filesystem as Kaggle output.",
+  "status_at_launch": "interactive notebook running"
+}

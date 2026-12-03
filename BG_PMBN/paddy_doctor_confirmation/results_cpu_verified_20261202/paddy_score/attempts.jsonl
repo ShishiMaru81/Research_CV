@@ -1,0 +1,10 @@
+{"stage": "inputs", "id": "score", "status": "completed", "seconds": 11.349443600000086}
+{"stage": "checkpoint", "id": "source", "status": "completed", "seconds": 12.87093620000087}
+{"stage": "score", "id": "source_only", "status": "completed", "seconds": 141.09651010000016}
+{"stage": "score", "id": "101_deep_pooled", "status": "completed", "seconds": 114.5861101999999}
+{"stage": "score", "id": "101_ema_retain", "status": "completed", "seconds": 122.8086205999989}
+{"stage": "score", "id": "202_deep_pooled", "status": "completed", "seconds": 111.1726675000009}
+{"stage": "score", "id": "202_ema_retain", "status": "completed", "seconds": 109.27180489999955}
+{"stage": "score", "id": "303_deep_pooled", "status": "completed", "seconds": 112.88548590000028}
+{"stage": "score", "id": "303_ema_retain", "status": "completed", "seconds": 118.50686159999896}
+{"stage": "analysis", "id": "paired_bootstrap", "status": "completed", "seconds": 0.19655629999942903}

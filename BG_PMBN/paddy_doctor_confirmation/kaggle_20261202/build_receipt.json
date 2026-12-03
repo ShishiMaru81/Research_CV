@@ -1,0 +1,16 @@
+{
+  "bundles": {
+    "calibration": "6ab766246929148c0c89e1b0013cb78fb9528fa9677b9cd100c2ee8ed29944fb",
+    "score": "ef701c3f6a127bb190f9df53fda253d4b396c0553c4659827d0470bb35db64f3"
+  },
+  "protocol_sha256": "737ffdcf63f75fa72b466b0d129dbaca9473458e7af43d5130ed75bd46f35637",
+  "runtime": {
+    "checkpoint.pth": "d1277ac856628dc7f55ee509b192eb87fe4734def61b37734c33afed8b0606c1",
+    "curate.py": "20e512db585d78a8b6a288b5a1b2dbbf9e493f8924195c229b6633c661a09fb0",
+    "deep_bn.py": "90c05ea77dba45dc752b67533a8db017c9721e820855e6710853264ce399bd5a",
+    "dev_blend.py": "0795929b5637decca78630ad5fa1309c410fc995dfe54f3639e6f8d66bf23fc8",
+    "dev_ema.py": "037f766d330e6aba5c09b0ea36448f15114ee62d4f801aa1dd1eb140625c1766",
+    "paddy_confirm.py": "08dc9e9b539b1344220ecef94d9c93a8523e23efc39c3084ae3bb69c08bbcaf6",
+    "pilot.py": "8ee018bd3fb103c3005a13617f9c594e0222d6f87e7c4d5dfbeca805e4c0ba3b"
+  }
+}

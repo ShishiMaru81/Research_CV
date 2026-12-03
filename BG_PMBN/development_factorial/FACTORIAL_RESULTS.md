@@ -30,7 +30,7 @@ The source-only macro-F1 was **0.6145** (95% CI 0.5143 to 0.7044), with healthy 
 | Source initialization minus reset, first layer | +0.0317 | −0.0260 to +0.0969 |
 | Oracle minus pooled, first layer | −0.0303 | −0.0823 to +0.0071 |
 
-Intervals use 10,000 paired class-stratified group bootstrap resamples with seed 8142, conditional on this checkpoint, development cohort and three calibration draws. Secondary intervals are descriptive and unadjusted. The saved summary includes every cell's class recalls, every draw, all 85 confusion matrices and all 50 paired comparisons. [Full results](kaggle_run_20261202/development_factorial/summary_public.json).
+Intervals use 10,000 paired class-stratified group bootstrap resamples with seed 8142, conditional on this checkpoint, development cohort and three calibration draws. Secondary intervals are descriptive and unadjusted. The saved summary includes every cell's class recalls, every draw, all 85 confusion matrices and all 50 paired comparisons. [Full results](kaggle_run_20261202/development_factorial/summary_public.json) · Predictions (local research archive).
 
 ## Interpretation
 

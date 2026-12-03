@@ -1,0 +1,4 @@
+model,n_cells,baseline_macro_f1_mean,adabn_macro_f1_mean,delta_macro_f1_mean,delta_macro_f1_std,n_positive,source
+MobileNetV2,6,0.384818,0.397906,0.013088,0.156273,3,frozen_results_v2/adabn_results.csv
+EfficientNet-B0,6,0.378953,0.319270,-0.059684,0.119279,2,frozen_results_v2/adabn_results.csv
+ResNet50,6,0.482816,0.363413,-0.119402,0.070985,0,frozen_results_v2/adabn_results.csv

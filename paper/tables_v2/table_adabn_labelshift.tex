@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{AdaBN change and source-target label-shift distances by transfer cell. Source: \texttt{frozen\_results\_v2/adabn\_labelshift.csv}.}
+\label{tab:adabn_labelshift}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+train\_dataset & test\_dataset & model & seed & delta\_macro\_f1 & tv\_distance & kl\_sym & chi2 & bn\_layers \\
+\midrule
+BRRI & Dhan-Shomadhan & EfficientNet-B0 & 42.000 & -0.095 & 0.116 & 0.041 & 0.093 & 49.000 \\
+BRRI & Dhan-Shomadhan & MobileNetV2 & 42.000 & -0.112 & 0.116 & 0.041 & 0.093 & 52.000 \\
+BRRI & Dhan-Shomadhan & ResNet50 & 42.000 & -0.201 & 0.116 & 0.041 & 0.093 & 53.000 \\
+BRRI & RiceLeafBD & EfficientNet-B0 & 42.000 & 0.047 & 0.395 & 0.330 & 0.767 & 49.000 \\
+BRRI & RiceLeafBD & MobileNetV2 & 42.000 & -0.086 & 0.395 & 0.330 & 0.767 & 52.000 \\
+BRRI & RiceLeafBD & ResNet50 & 42.000 & -0.086 & 0.395 & 0.330 & 0.767 & 53.000 \\
+Dhan-Shomadhan & BRRI & EfficientNet-B0 & 42.000 & -0.071 & 0.116 & 0.041 & 0.075 & 49.000 \\
+Dhan-Shomadhan & BRRI & MobileNetV2 & 42.000 & 0.141 & 0.116 & 0.041 & 0.075 & 52.000 \\
+Dhan-Shomadhan & BRRI & ResNet50 & 42.000 & -0.139 & 0.116 & 0.041 & 0.075 & 53.000 \\
+Dhan-Shomadhan & RiceLeafBD & EfficientNet-B0 & 42.000 & -0.270 & 0.015 & 0.000 & 0.001 & 49.000 \\
+Dhan-Shomadhan & RiceLeafBD & MobileNetV2 & 42.000 & 0.124 & 0.015 & 0.000 & 0.001 & 52.000 \\
+Dhan-Shomadhan & RiceLeafBD & ResNet50 & 42.000 & -0.000 & 0.015 & 0.000 & 0.001 & 53.000 \\
+RiceLeafBD & BRRI & EfficientNet-B0 & 42.000 & 0.052 & 0.395 & 0.330 & 0.714 & 49.000 \\
+RiceLeafBD & BRRI & MobileNetV2 & 42.000 & 0.190 & 0.395 & 0.330 & 0.714 & 52.000 \\
+RiceLeafBD & BRRI & ResNet50 & 42.000 & -0.117 & 0.395 & 0.330 & 0.714 & 53.000 \\
+RiceLeafBD & Dhan-Shomadhan & EfficientNet-B0 & 42.000 & -0.020 & 0.015 & 0.000 & 0.001 & 49.000 \\
+RiceLeafBD & Dhan-Shomadhan & MobileNetV2 & 42.000 & -0.178 & 0.015 & 0.000 & 0.001 & 52.000 \\
+RiceLeafBD & Dhan-Shomadhan & ResNet50 & 42.000 & -0.173 & 0.015 & 0.000 & 0.001 & 53.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

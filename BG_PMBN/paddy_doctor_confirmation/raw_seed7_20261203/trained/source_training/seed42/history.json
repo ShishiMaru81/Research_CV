@@ -1,0 +1,108 @@
+{
+  "augmentation": "default",
+  "best_val_macro_f1": 0.9422180801491147,
+  "checkpoint_path": "checkpoint.pth",
+  "class_to_index": {
+    "healthy": 0,
+    "tungro": 1
+  },
+  "classes": [
+    "healthy",
+    "tungro"
+  ],
+  "eval_dataset": "brri_rice_disease_pest",
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 0.6695334882621305,
+      "val_accuracy": 0.8548387289047241,
+      "val_loss": 0.6419648316598707,
+      "val_macro_f1": 0.8397932816537468
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 0.6144071793802429,
+      "val_accuracy": 0.774193525314331,
+      "val_loss": 0.5969367623329163,
+      "val_macro_f1": 0.7638095238095238
+    },
+    {
+      "epoch": 3.0,
+      "train_loss": 0.5695157732282367,
+      "val_accuracy": 0.8870967626571655,
+      "val_loss": 0.5099137560013802,
+      "val_macro_f1": 0.8630050505050505
+    },
+    {
+      "epoch": 4.0,
+      "train_loss": 0.5108843965907925,
+      "val_accuracy": 0.8629032373428345,
+      "val_loss": 0.44186736306836527,
+      "val_macro_f1": 0.806374575181409
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": 0.422398993665298,
+      "val_accuracy": 0.9516128897666931,
+      "val_loss": 0.34846911122722013,
+      "val_macro_f1": 0.9422180801491147
+    },
+    {
+      "epoch": 6.0,
+      "train_loss": 0.34720541154661194,
+      "val_accuracy": 0.8951612710952759,
+      "val_loss": 0.27957350304049833,
+      "val_macro_f1": 0.8775727196779828
+    },
+    {
+      "epoch": 7.0,
+      "train_loss": 0.2713595008070416,
+      "val_accuracy": 0.8790322542190552,
+      "val_loss": 0.2899212712241757,
+      "val_macro_f1": 0.864184008762322
+    },
+    {
+      "epoch": 8.0,
+      "train_loss": 0.24120141183652893,
+      "val_accuracy": 0.8951612710952759,
+      "val_loss": 0.2380781231387969,
+      "val_macro_f1": 0.8775727196779828
+    },
+    {
+      "epoch": 9.0,
+      "train_loss": 0.2096733298800283,
+      "val_accuracy": 0.8790322542190552,
+      "val_loss": 0.24091963133504313,
+      "val_macro_f1": 0.8587377534745956
+    },
+    {
+      "epoch": 10.0,
+      "train_loss": 0.2175394628780434,
+      "val_accuracy": 0.8709677457809448,
+      "val_loss": 0.2551863126216396,
+      "val_macro_f1": 0.8559814169570268
+    },
+    {
+      "epoch": 11.0,
+      "train_loss": 0.17390092312263744,
+      "val_accuracy": 0.8790322542190552,
+      "val_loss": 0.24889747221623698,
+      "val_macro_f1": 0.864184008762322
+    },
+    {
+      "epoch": 12.0,
+      "train_loss": 0.16895474419126003,
+      "val_accuracy": 0.8790322542190552,
+      "val_loss": 0.24469164879091324,
+      "val_macro_f1": 0.864184008762322
+    }
+  ],
+  "model_name": "resnet50",
+  "run_tag": "paddy-raw-source-replication",
+  "seed": 42,
+  "split_seed": 42,
+  "train_datasets": [
+    "brri_rice_disease_pest"
+  ],
+  "train_seed": 42
+}

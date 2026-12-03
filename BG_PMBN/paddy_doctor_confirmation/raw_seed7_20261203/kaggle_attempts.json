@@ -1,0 +1,24 @@
+{
+  "dataset_version": 1,
+  "dataset_version_id": 23355156,
+  "dataset_url": "https://www.kaggle.com/datasets/happychamp/brri-raw-seed-replication-inputs",
+  "source_archive_sha256": "16c0e9c116aa482b0187c8c560eef8eadc29177a4fc10b00e2229b68e598c3b5",
+  "source_spec_sha256": "58fd2f08c3226df07d7d4ed948ae59fc182743cbcbe4a5b70d323acccfb5e494",
+  "attempts": [
+    {
+      "version": 1,
+      "id": 377492531,
+      "status": "cancelled",
+      "runtime_seconds": 0,
+      "notebook_sha256": "ccc7fb78862a750a8621b61ba2c43e2c053f6a803c9279613609d1999d9f1df1",
+      "reason": "The dataset uploader expanded the archive. The original wrapper expected a ZIP. Cancelled before training."
+    },
+    {
+      "version": 2,
+      "id": 377494118,
+      "status_at_submission": "queued",
+      "notebook_sha256": "a029cbe159881375ede5801ac19245eece611828311f57d169c1beea408fda6a",
+      "reason": "Verified support for both archive and expanded mounts, and rejection of an undeclared file."
+    }
+  ]
+}

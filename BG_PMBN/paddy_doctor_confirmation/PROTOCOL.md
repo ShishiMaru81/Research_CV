@@ -1,0 +1,17 @@
+# Fresh-cohort test of deeper pooled BatchNorm
+
+This test carries forward the 25% target blend in `layer3.0.bn1` from the development experiment. Paddy Doctor provides a separate field collection from Tamil Nadu, India. Evaluate the public 10,407-image competition subset mirrored on Hugging Face at revision `774edfc6bf92e9ca0ad29aeb5c1eccf4e9968182`. Use only its originally labeled normal and tungro photos. Map normal to healthy. [Development results](../development_deep_bn/DEEP_BN_RESULTS.md) · [Authors’ dataset description](https://paddydoc.github.io/dataset/) · [Pinned mirror](https://huggingface.co/datasets/anthony2261/paddy-disease-classification/tree/774edfc6bf92e9ca0ad29aeb5c1eccf4e9968182).
+
+## Qualification before model inference
+
+- Verify both shard identities and the label, cultivar and age metadata. Keep original image bytes from the pinned mirror. Screen the binary subset for exact bytes, EXIF-oriented pixels and perceptual and geometric candidates. Screen against all 5,419 domestic benchmark images and 3,819 previously reviewed RiceLeafDiseaseBD v3 images. Quarantine suspected matches to prior collections and groups with conflicting labels or cultivars.
+- Keep one deterministic representative per screened identity group. Separate calibration and score by whole cultivar. Among feasible partitions, maximize the total number of score groups, then the smaller score class count, then choose lexicographically by calibration cultivar names. Require at least 100 groups per score class and at least two score cultivars. Prefer support for three disjoint calibration draws of 37 healthy and 59 tungro images. If needed, allow overlap across the three fixed draws while preserving distinct groups within each draw. Determine support before inference. Cultivar separation and image screening bound leakage risk. Plant, plot and acquisition-session identities require separate metadata.
+- Use seeds 101, 202 and 303 with three batches of 32 per draw. Use healthy counts of 12, 12 and 13 in the three batches and shuffle each before fitting. Use labels to curate the fixed panels, and project label-free fit inputs. Keep score labels and photos exclusively in the Score input.
+
+## Frozen comparisons
+
+- Score the original Week 12 seed-42 BRRI ResNet50 checkpoint, the registered deeper pooled blend, and all-layer source-initialized EMA at momentum 0.1. Supply identical fit images and order to both adaptation methods. Use the stored source moments during the deeper pre-BN forward passes, then replace only the selected layer's running mean and variance using the mixture formula from development.
+- Use the archived orientation handling, 224 × 224 OpenCV resize and ImageNet normalization. Keep learned parameters and affine coefficients fixed. Freeze every fitted buffer before opening score data. Score the same healthy/tungro groups for all seven states.
+- The primary endpoint is pooled minus source-only macro-F1. Report pooled minus EMA and EMA minus source-only, both class recalls and the per-cultivar sensitivity on groups with both classes. Use 10,000 paired class-stratified resamples of the fixed screened evaluation groups, seed 8142. Intervals are conditional on the draws and the selected cultivars.
+
+The fitting job mounts only the calibration bundle and pinned checkpoint. The scoring job mounts only the separate score bundle and the committed fit output. Save provenance receipts, buffer hashes, attempts and predictions for independent readback.

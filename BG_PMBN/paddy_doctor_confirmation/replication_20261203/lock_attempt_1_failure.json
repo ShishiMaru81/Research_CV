@@ -1,0 +1,10 @@
+{
+  "stage": "lock",
+  "status": "failed",
+  "attempt": 1,
+  "date": "2026-12-03",
+  "error": "ValueError: Cannot isolate the original checkpoint validation",
+  "reason": "The code fragment for the model hash check also matched a separate pilot-only protocol check.",
+  "resolution": "Scoped the replacement to the complete checkpoint-file guard in pilot.load_model.",
+  "fit_or_score_inference_started": false
+}

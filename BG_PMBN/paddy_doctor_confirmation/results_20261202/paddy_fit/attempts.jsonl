@@ -1,0 +1,9 @@
+{"stage": "inputs", "id": "calibration", "status": "completed", "seconds": 19.970517023000014}
+{"stage": "checkpoint", "id": "source", "status": "completed", "seconds": 9.503449990999997}
+{"stage": "fit", "id": "101_deep_pooled", "status": "completed", "seconds": 3.7269602430000077}
+{"stage": "fit", "id": "101_ema_retain", "status": "completed", "seconds": 0.6964551930000198}
+{"stage": "fit", "id": "202_deep_pooled", "status": "completed", "seconds": 0.623889341999984}
+{"stage": "fit", "id": "202_ema_retain", "status": "completed", "seconds": 0.655081445999997}
+{"stage": "fit", "id": "303_deep_pooled", "status": "completed", "seconds": 0.6261230080000075}
+{"stage": "fit", "id": "303_ema_retain", "status": "completed", "seconds": 0.6588487260000022}
+{"stage": "freeze", "id": "fit_receipt", "status": "completed", "seconds": 0.07105860300001154}

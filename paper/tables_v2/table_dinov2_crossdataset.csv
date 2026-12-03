@@ -1,0 +1,7 @@
+model,train_dataset,test_dataset,n_seeds,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,n_samples,source
+DINOv2,BRRI,Dhan-Shomadhan,3,0.533981,0.000000,0.512427,0.000000,103,frozen_results_v2/dinov2_crossdataset.csv
+DINOv2,BRRI,RiceLeafBD,3,0.837607,0.000000,0.820625,0.000000,117,frozen_results_v2/dinov2_crossdataset.csv
+DINOv2,Dhan-Shomadhan,BRRI,3,0.553922,0.000000,0.561346,0.000000,204,frozen_results_v2/dinov2_crossdataset.csv
+DINOv2,Dhan-Shomadhan,RiceLeafBD,3,0.827068,0.000000,0.823067,0.000000,133,frozen_results_v2/dinov2_crossdataset.csv
+DINOv2,RiceLeafBD,BRRI,3,0.685039,0.000000,0.659152,0.000000,127,frozen_results_v2/dinov2_crossdataset.csv
+DINOv2,RiceLeafBD,Dhan-Shomadhan,3,0.862745,0.000000,0.851559,0.000000,51,frozen_results_v2/dinov2_crossdataset.csv

@@ -14,8 +14,10 @@ The follow-up investigates how image backgrounds, calibration class proportions,
 | [External RiceLeafDiseaseBD v3 evaluation](BG_PMBN/external_confirmation/confirmation_ema/EXTERNAL_EMA_RESULTS.md) | On 1,471 held-out groups, three source-initialized updates reached 0.7533 macro-F1, compared with 0.7075 for source-only and 0.3045 after reset. The paired gain over source-only was +0.0459 (95% CI +0.0237 to +0.0686). Both 12-batch conditions scored below source-only. |
 | [Development background × prior factorial](BG_PMBN/development_factorial/FACTORIAL_RESULTS.md) | On 85 development groups, keeping source statistics changed the all-layer interaction from −0.0908 to +0.1191 macro-F1. The paired change was +0.2099 (95% CI +0.1091 to +0.3127). |
 | [First-layer oracle and shrinkage](BG_PMBN/development_blend/DEVELOPMENT_RESULTS.md) | True-label prior matching outscored pooled moments at each of the three nonzero blend weights. All tested oracle blends scored below source-only on the development cohort. |
+| [Deeper-layer oracle](BG_PMBN/FOLLOWUP_MANUSCRIPT.md#results) | At the prespecified 25% blend, oracle weighting and pooled moments made identical predictions across all draws for both tested checkpoints. |
+| [Paddy Doctor replication](BG_PMBN/paddy_doctor_confirmation/raw_seed7_20261203/KAGGLE_RUN.md) | The 25% pooled blend improved macro-F1 over source-only by +0.1233 and +0.0995 across two matched raw-image training seeds. Both comparisons with all-layer EMA had paired intervals spanning zero. |
 
-These results concern one checkpoint and one binary task. The full Background-Guided Prior-Matched Batch Normalization (BG-PMBN) method is a proposed extension. The next diagnostic compares pooled and oracle class weighting at the same deeper layer scope on identical foregrounds.
+The follow-up concerns healthy-versus-tungro classification with ResNet50. The oracle comparison missed the predefined advancement threshold for the proposed BG-PMBN method. [Follow-up manuscript](BG_PMBN/FOLLOWUP_MANUSCRIPT.md) · [Amended benchmark manuscript](paper/manuscript_v2.md)
 
 The extension includes the [research audit](BG_PMBN/RESEARCH_AUDIT.md), [roadmap](BG_PMBN/RESEARCH_ROADMAP.md), [experiment plan](BG_PMBN/EXPERIMENT_PLAN.md), [novelty analysis](BG_PMBN/NOVELTY_ANALYSIS.md), and [experiment tracker](BG_PMBN/EXPERIMENT_TRACKER.csv).
 

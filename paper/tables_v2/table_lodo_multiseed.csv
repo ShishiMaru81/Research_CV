@@ -1,0 +1,10 @@
+held_out_dataset,model,n_seeds,macro_f1_mean,macro_f1_std,n_samples,source
+BRRI,EfficientNet-B0,3,0.162380,0.031373,295,frozen_results_v2/lodo_all_seeds.csv
+BRRI,MobileNetV2,3,0.235479,0.032005,295,frozen_results_v2/lodo_all_seeds.csv
+BRRI,ResNet50,3,0.291011,0.029658,295,frozen_results_v2/lodo_all_seeds.csv
+Dhan-Shomadhan,EfficientNet-B0,3,0.458175,0.030635,124,frozen_results_v2/lodo_all_seeds.csv
+Dhan-Shomadhan,MobileNetV2,3,0.313180,0.014400,124,frozen_results_v2/lodo_all_seeds.csv
+Dhan-Shomadhan,ResNet50,3,0.370014,0.021840,124,frozen_results_v2/lodo_all_seeds.csv
+RiceLeafBD,EfficientNet-B0,3,0.492063,0.042601,171,frozen_results_v2/lodo_all_seeds.csv
+RiceLeafBD,MobileNetV2,3,0.500681,0.079454,171,frozen_results_v2/lodo_all_seeds.csv
+RiceLeafBD,ResNet50,3,0.397772,0.013463,171,frozen_results_v2/lodo_all_seeds.csv

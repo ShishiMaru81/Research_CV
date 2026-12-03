@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{Baseline directed cross-dataset transfer and generalization gaps. Source: \texttt{frozen\_results\_v2/crossdataset\_matrix.csv}, \texttt{frozen\_results\_v2/generalization\_gap.csv}.}
+\label{tab:transfer_baseline_gap}
+\begin{tabular}{lrrrrrrr}
+\toprule
+train\_dataset & test\_dataset & model & seed & n\_samples & in\_dataset\_macro\_f1 & cross\_macro\_f1 & generalization\_gap \\
+\midrule
+BRRI & Dhan-Shomadhan & EfficientNet-B0 & 42.000 & 103.000 & 0.700 & 0.251 & 0.449 \\
+BRRI & Dhan-Shomadhan & MobileNetV2 & 42.000 & 103.000 & 0.642 & 0.409 & 0.233 \\
+BRRI & Dhan-Shomadhan & ResNet50 & 42.000 & 103.000 & 0.836 & 0.527 & 0.309 \\
+BRRI & RiceLeafBD & EfficientNet-B0 & 42.000 & 117.000 & 0.882 & 0.424 & 0.458 \\
+BRRI & RiceLeafBD & MobileNetV2 & 42.000 & 117.000 & 0.767 & 0.573 & 0.195 \\
+BRRI & RiceLeafBD & ResNet50 & 42.000 & 117.000 & 0.787 & 0.300 & 0.487 \\
+Dhan-Shomadhan & BRRI & EfficientNet-B0 & 42.000 & 204.000 & 0.673 & 0.360 & 0.313 \\
+Dhan-Shomadhan & BRRI & MobileNetV2 & 42.000 & 204.000 & 0.609 & 0.296 & 0.313 \\
+Dhan-Shomadhan & BRRI & ResNet50 & 42.000 & 204.000 & 0.574 & 0.373 & 0.201 \\
+Dhan-Shomadhan & RiceLeafBD & EfficientNet-B0 & 42.000 & 133.000 & 0.896 & 0.524 & 0.372 \\
+Dhan-Shomadhan & RiceLeafBD & MobileNetV2 & 42.000 & 133.000 & 0.816 & 0.526 & 0.291 \\
+Dhan-Shomadhan & RiceLeafBD & ResNet50 & 42.000 & 133.000 & 0.918 & 0.596 & 0.322 \\
+RiceLeafBD & BRRI & EfficientNet-B0 & 42.000 & 127.000 & 0.981 & 0.375 & 0.606 \\
+RiceLeafBD & BRRI & MobileNetV2 & 42.000 & 127.000 & 0.962 & 0.333 & 0.629 \\
+RiceLeafBD & BRRI & ResNet50 & 42.000 & 127.000 & 0.990 & 0.625 & 0.366 \\
+RiceLeafBD & Dhan-Shomadhan & EfficientNet-B0 & 42.000 & 51.000 & 0.953 & 0.383 & 0.570 \\
+RiceLeafBD & Dhan-Shomadhan & MobileNetV2 & 42.000 & 51.000 & 0.908 & 0.510 & 0.398 \\
+RiceLeafBD & Dhan-Shomadhan & ResNet50 & 42.000 & 51.000 & 0.930 & 0.471 & 0.459 \\
+\bottomrule
+\end{tabular}
+\end{table}

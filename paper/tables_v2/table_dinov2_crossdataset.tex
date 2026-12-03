@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{DINOv2 linear-probe directed cross-dataset performance across seeds. Source: \texttt{frozen\_results\_v2/dinov2\_crossdataset.csv}.}
+\label{tab:dinov2_crossdataset}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+model & train\_dataset & test\_dataset & n\_seeds & accuracy\_mean & accuracy\_std & macro\_f1\_mean & macro\_f1\_std & n\_samples \\
+\midrule
+DINOv2 & BRRI & Dhan-Shomadhan & 3.000 & 0.534 & 0.000 & 0.512 & 0.000 & 103.000 \\
+DINOv2 & BRRI & RiceLeafBD & 3.000 & 0.838 & 0.000 & 0.821 & 0.000 & 117.000 \\
+DINOv2 & Dhan-Shomadhan & BRRI & 3.000 & 0.554 & 0.000 & 0.561 & 0.000 & 204.000 \\
+DINOv2 & Dhan-Shomadhan & RiceLeafBD & 3.000 & 0.827 & 0.000 & 0.823 & 0.000 & 133.000 \\
+DINOv2 & RiceLeafBD & BRRI & 3.000 & 0.685 & 0.000 & 0.659 & 0.000 & 127.000 \\
+DINOv2 & RiceLeafBD & Dhan-Shomadhan & 3.000 & 0.863 & 0.000 & 0.852 & 0.000 & 51.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

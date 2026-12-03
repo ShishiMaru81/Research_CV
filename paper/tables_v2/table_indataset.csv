@@ -1,0 +1,10 @@
+dataset,model,seed,accuracy,macro_f1,n_samples,source
+BRRI,EfficientNet-B0,42,0.673913,0.645500,414,frozen_results_v2/indataset_results.csv
+BRRI,MobileNetV2,42,0.599034,0.570476,414,frozen_results_v2/indataset_results.csv
+BRRI,ResNet50,42,0.724638,0.699318,414,frozen_results_v2/indataset_results.csv
+Dhan-Shomadhan,EfficientNet-B0,42,0.658683,0.650376,167,frozen_results_v2/indataset_results.csv
+Dhan-Shomadhan,MobileNetV2,42,0.622754,0.614528,167,frozen_results_v2/indataset_results.csv
+Dhan-Shomadhan,ResNet50,42,0.610778,0.590179,167,frozen_results_v2/indataset_results.csv
+RiceLeafBD,EfficientNet-B0,42,0.868085,0.882850,235,frozen_results_v2/indataset_results.csv
+RiceLeafBD,MobileNetV2,42,0.893617,0.906984,235,frozen_results_v2/indataset_results.csv
+RiceLeafBD,ResNet50,42,0.897872,0.912577,235,frozen_results_v2/indataset_results.csv

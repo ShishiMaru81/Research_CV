@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Masking comparison; the final row is the explicitly pooled SAM summary. Source: \texttt{frozen\_results\_v2/crossdataset\_matrix.csv}, \texttt{frozen\_results\_v2/crossdataset\_matrix\_masked\_sam\_leaf.csv}, \texttt{frozen\_results\_v2/crossdataset\_matrix\_masked\_sam\_leaf\_seed2024.csv}, \texttt{frozen\_results\_v2/crossdataset\_matrix\_masked\_hsv\_leaf.csv}, \texttt{frozen\_results\_v2/masked\_summary\_sam\_leaf.csv}.}
+\label{tab:masking_summary}
+\begin{tabular}{lrrrrr}
+\toprule
+condition & model & n\_cells & mean\_cross\_macro\_f1 & std\_cross\_macro\_f1 & mean\_paired\_delta \\
+\midrule
+Raw (seed 42) & MobileNetV2 & 6.000 & 0.441 & 0.112 &  \\
+Raw (seed 42) & EfficientNet-B0 & 6.000 & 0.386 & 0.089 &  \\
+Raw (seed 42) & ResNet50 & 6.000 & 0.482 & 0.127 &  \\
+SAM (seed 42) & MobileNetV2 & 6.000 & 0.476 & 0.155 &  \\
+SAM (seed 42) & EfficientNet-B0 & 6.000 & 0.518 & 0.114 &  \\
+SAM (seed 42) & ResNet50 & 6.000 & 0.554 & 0.149 &  \\
+SAM (seed 2024) & MobileNetV2 & 6.000 & 0.500 & 0.179 &  \\
+SAM (seed 2024) & EfficientNet-B0 & 6.000 & 0.458 & 0.175 &  \\
+SAM (seed 2024) & ResNet50 & 6.000 & 0.556 & 0.183 &  \\
+HSV (seed 42) & MobileNetV2 & 6.000 & 0.483 & 0.131 &  \\
+HSV (seed 42) & EfficientNet-B0 & 6.000 & 0.477 & 0.146 &  \\
+HSV (seed 42) & ResNet50 & 6.000 & 0.469 & 0.168 &  \\
+SAM pooled (seeds 42 and 2024) & All CNNs & 36.000 & 0.510 & 0.154 & 0.066 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Seed-42 aggregate strong-augmentation effects across transfer cells. Source: \texttt{frozen\_results\_v2/mitigation\_pairwise\_aug.csv}.}
+\label{tab:augmentation_summary}
+\begin{tabular}{lrrrrrrr}
+\toprule
+model & n\_cells & baseline\_mean & augmented\_mean & delta\_mean & delta\_std & n\_positive & gap\_reduction\_mean \\
+\midrule
+EfficientNet-B0 & 6.000 & 0.386 & 0.457 & 0.071 & 0.073 & 5.000 & 0.088 \\
+MobileNetV2 & 6.000 & 0.441 & 0.444 & 0.003 & 0.160 & 4.000 & -0.038 \\
+ResNet50 & 6.000 & 0.482 & 0.609 & 0.127 & 0.168 & 5.000 & 0.114 \\
+All CNNs & 18.000 & 0.436 & 0.503 & 0.067 & 0.142 & 14.000 & 0.055 \\
+\bottomrule
+\end{tabular}
+\end{table}

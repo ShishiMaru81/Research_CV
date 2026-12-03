@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "version": 2,
+  "script_version_id": 377279192,
+  "elapsed_seconds": 23.6,
+  "stage": "pre-inference mount guard",
+  "observed_date": "2026-12-03",
+  "error": "ValueError: Unexpected mounted input: notebooks/happychamp/paddy-doctor-deep-bn-fit/custom.css"
+}
